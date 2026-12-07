@@ -1,0 +1,2 @@
+cores.sort()
+print(cores)
